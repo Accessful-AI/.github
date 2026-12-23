@@ -6,23 +6,23 @@
 | --- | --- | --- | --- |
 | 📌 [e2e-suite](https://github.com/Accessful-AI/e2e-suite) | ⬜ No runs | ⬜ 2 | — |
 | [.github](https://github.com/Accessful-AI/.github) | 🟡 Running | 🟡 1 ✅ 1 | just now |
-| [keystone](https://github.com/Accessful-AI/keystone) | 🔴 Failing | ✅ 2 ❌ 1 🚫 1 | 9h ago |
-| [accessful-notification-service](https://github.com/Accessful-AI/accessful-notification-service) | 🔴 Failing | ❌ 1 ⏭️ 1 | 14h ago |
-| [accessful-website](https://github.com/Accessful-AI/accessful-website) | 🟢 Passing | ✅ 3 | 16h ago |
-| [accessful-truetag](https://github.com/Accessful-AI/accessful-truetag) | 🟢 Passing | ✅ 3 | 17h ago |
-| [accessful-gateway-service](https://github.com/Accessful-AI/accessful-gateway-service) | ⏭️ Skipped | ⏭️ 1 | 19h ago |
-| [accessful-ui](https://github.com/Accessful-AI/accessful-ui) | 🟢 Passing | ✅ 3 | 20h ago |
+| [keystone](https://github.com/Accessful-AI/keystone) | 🔴 Failing | ❌ 1 ✅ 1 🚫 1 ⏭️ 1 | 20m ago |
+| [accessful-uaudit](https://github.com/Accessful-AI/accessful-uaudit) | 🔴 Failing | ✅ 3 ⏭️ 3 ❌ 1 | 1h ago |
+| [accessful-ui](https://github.com/Accessful-AI/accessful-ui) | 🟢 Passing | ✅ 3 | 6h ago |
+| [accessful-notification-service](https://github.com/Accessful-AI/accessful-notification-service) | 🔴 Failing | ❌ 1 ⏭️ 1 | 1d ago |
+| [accessful-website](https://github.com/Accessful-AI/accessful-website) | 🟢 Passing | ✅ 3 | 1d ago |
+| [accessful-truetag](https://github.com/Accessful-AI/accessful-truetag) | 🟢 Passing | ✅ 3 | 1d ago |
+| [accessful-gateway-service](https://github.com/Accessful-AI/accessful-gateway-service) | ⏭️ Skipped | ⏭️ 1 | 1d ago |
 | [accessful-ai-resolver](https://github.com/Accessful-AI/accessful-ai-resolver) | 🟢 Passing | ✅ 3 | 1d ago |
 | [accessful-resolver-service](https://github.com/Accessful-AI/accessful-resolver-service) | 🟢 Passing | ✅ 1 ⏭️ 1 | 1d ago |
 | [accessful-pdf-upload-service](https://github.com/Accessful-AI/accessful-pdf-upload-service) | 🟢 Passing | ✅ 5 ⏭️ 1 | 1d ago |
 | [accessful-finance-service](https://github.com/Accessful-AI/accessful-finance-service) | 🟢 Passing | ✅ 2 ⏭️ 1 | 1d ago |
 | [accessful-pdf-analyzer-service](https://github.com/Accessful-AI/accessful-pdf-analyzer-service) | 🟢 Passing | ✅ 1 ⏭️ 1 | 1d ago |
-| [accessful-mind](https://github.com/Accessful-AI/accessful-mind) | 🟢 Passing | ✅ 2 | 1d ago |
-| [accessful-uaudit](https://github.com/Accessful-AI/accessful-uaudit) | 🔴 Failing | ✅ 3 ⏭️ 3 ❌ 1 | 1d ago |
+| [accessful-mind](https://github.com/Accessful-AI/accessful-mind) | 🟢 Passing | ✅ 2 | 2d ago |
 | [accessful-platform-iac](https://github.com/Accessful-AI/accessful-platform-iac) | 🟢 Passing | ✅ 5 | 4d ago |
-| [accessful-scan](https://github.com/Accessful-AI/accessful-scan) | 🟢 Passing | ✅ 1 | 8d ago |
-| [accessful-discovery-service](https://github.com/Accessful-AI/accessful-discovery-service) | 🟢 Passing | ✅ 1 | 9d ago |
-| [accessful-api-documentation](https://github.com/Accessful-AI/accessful-api-documentation) | 🟢 Passing | ✅ 1 | 10d ago |
+| [accessful-scan](https://github.com/Accessful-AI/accessful-scan) | 🟢 Passing | ✅ 1 | 9d ago |
+| [accessful-discovery-service](https://github.com/Accessful-AI/accessful-discovery-service) | 🟢 Passing | ✅ 1 | 10d ago |
+| [accessful-api-documentation](https://github.com/Accessful-AI/accessful-api-documentation) | 🟢 Passing | ✅ 1 | 11d ago |
 | [accessful-summary-service](https://github.com/Accessful-AI/accessful-summary-service) | 🟢 Passing | ✅ 1 | 2w ago |
 | [accessful-language-service](https://github.com/Accessful-AI/accessful-language-service) | ⏭️ Skipped | ⏭️ 1 | 3w ago |
 | [accessful-auth-service](https://github.com/Accessful-AI/accessful-auth-service) | 🟢 Passing | ✅ 1 ⏭️ 1 | 6w ago |
@@ -47,25 +47,51 @@
 
 | Workflow | Status | Last run |
 | --- | --- | --- |
-| [Update Dashboard](https://github.com/Accessful-AI/.github/actions/runs/51139281403) | 🟡 in progress | 2026-12-22 18:42 UTC |
-| [CodeQL](https://github.com/Accessful-AI/.github/actions/runs/50981035310) | ✅ success | 2026-12-22 05:27 UTC |
+| [Update Dashboard](https://github.com/Accessful-AI/.github/actions/runs/51249092075) | 🟡 in progress | 2026-12-23 04:40 UTC |
+| [CodeQL](https://github.com/Accessful-AI/.github/actions/runs/51139595131) | ✅ success | 2026-12-22 18:44 UTC |
 
 </details>
 
 <details>
-<summary>🔴 <b>keystone</b> · 4 workflows · updated 9h ago</summary>
+<summary>🔴 <b>keystone</b> · 4 workflows · updated 20m ago</summary>
 
 | Workflow | Status | Last run |
 | --- | --- | --- |
 | [Dependency Security](https://github.com/Accessful-AI/keystone/actions/runs/50793577387) | ❌ failure | 2026-12-21 11:47 UTC |
 | [Publish Keystone](https://github.com/Accessful-AI/keystone/actions/runs/35335090402) | ✅ success | 2026-12-22 09:31 UTC |
-| [Java Build](https://github.com/Accessful-AI/keystone/actions/runs/35335089990) | ✅ success | 2026-12-22 09:30 UTC |
 | [Copilot cloud agent](https://github.com/Accessful-AI/keystone/actions/runs/30035723629) | 🚫 cancelled | 2026-12-10 00:44 UTC |
+| [Java Build](https://github.com/Accessful-AI/keystone/actions/runs/35560567613) | ⏭️ skipped | 2026-12-23 04:19 UTC |
 
 </details>
 
 <details>
-<summary>🔴 <b>accessful-notification-service</b> · 2 workflows · updated 14h ago</summary>
+<summary>🔴 <b>accessful-uaudit</b> · 7 workflows · updated 1h ago</summary>
+
+| Workflow | Status | Last run |
+| --- | --- | --- |
+| [Claude Issue Fixer](https://github.com/Accessful-AI/accessful-uaudit/actions/runs/31735612908) | ❌ failure | 2026-12-13 12:58 UTC |
+| [CI](https://github.com/Accessful-AI/accessful-uaudit/actions/runs/35535446006) | ✅ success | 2026-12-23 03:20 UTC |
+| [Software Bill of Materials](https://github.com/Accessful-AI/accessful-uaudit/actions/runs/34831463630) | ✅ success | 2026-12-21 00:10 UTC |
+| [Refresh update metadata](https://github.com/Accessful-AI/accessful-uaudit/actions/runs/34825330748) | ✅ success | 2026-12-20 23:52 UTC |
+| [Claude PR Reviewer](https://github.com/Accessful-AI/accessful-uaudit/actions/runs/35535510155) | ⏭️ skipped | 2026-12-23 03:19 UTC |
+| [Claude Code Review](https://github.com/Accessful-AI/accessful-uaudit/actions/runs/35535510191) | ⏭️ skipped | 2026-12-23 03:19 UTC |
+| [Claude Code](https://github.com/Accessful-AI/accessful-uaudit/actions/runs/35535496630) | ⏭️ skipped | 2026-12-23 03:19 UTC |
+
+</details>
+
+<details>
+<summary>🟢 <b>accessful-ui</b> · 3 workflows · updated 6h ago</summary>
+
+| Workflow | Status | Last run |
+| --- | --- | --- |
+| [Validate candidate](https://github.com/Accessful-AI/accessful-ui/actions/runs/51175267451) | ✅ success | 2026-12-22 21:42 UTC |
+| [Build & Deploy to k3s](https://github.com/Accessful-AI/accessful-ui/actions/runs/33756087880) | ✅ success | 2026-12-21 22:21 UTC |
+| [K3s Build & Push](https://github.com/Accessful-AI/accessful-ui/actions/runs/25915337123) | ✅ success | 2026-12-04 12:57 UTC |
+
+</details>
+
+<details>
+<summary>🔴 <b>accessful-notification-service</b> · 2 workflows · updated 1d ago</summary>
 
 | Workflow | Status | Last run |
 | --- | --- | --- |
@@ -75,7 +101,7 @@
 </details>
 
 <details>
-<summary>🟢 <b>accessful-website</b> · 3 workflows · updated 16h ago</summary>
+<summary>🟢 <b>accessful-website</b> · 3 workflows · updated 1d ago</summary>
 
 | Workflow | Status | Last run |
 | --- | --- | --- |
@@ -86,7 +112,7 @@
 </details>
 
 <details>
-<summary>🟢 <b>accessful-truetag</b> · 3 workflows · updated 17h ago</summary>
+<summary>🟢 <b>accessful-truetag</b> · 3 workflows · updated 1d ago</summary>
 
 | Workflow | Status | Last run |
 | --- | --- | --- |
@@ -97,22 +123,11 @@
 </details>
 
 <details>
-<summary>⏭️ <b>accessful-gateway-service</b> · 1 workflow · updated 19h ago</summary>
+<summary>⏭️ <b>accessful-gateway-service</b> · 1 workflow · updated 1d ago</summary>
 
 | Workflow | Status | Last run |
 | --- | --- | --- |
 | [Java CI with Gradle](https://github.com/Accessful-AI/accessful-gateway-service/actions/runs/33356784047) | ⏭️ skipped | 2026-12-21 23:03 UTC |
-
-</details>
-
-<details>
-<summary>🟢 <b>accessful-ui</b> · 3 workflows · updated 20h ago</summary>
-
-| Workflow | Status | Last run |
-| --- | --- | --- |
-| [Build & Deploy to k3s](https://github.com/Accessful-AI/accessful-ui/actions/runs/33756087880) | ✅ success | 2026-12-21 22:21 UTC |
-| [Validate candidate](https://github.com/Accessful-AI/accessful-ui/actions/runs/50029030844) | ✅ success | 2026-12-17 10:21 UTC |
-| [K3s Build & Push](https://github.com/Accessful-AI/accessful-ui/actions/runs/25915337123) | ✅ success | 2026-12-04 12:57 UTC |
 
 </details>
 
@@ -173,27 +188,12 @@
 </details>
 
 <details>
-<summary>🟢 <b>accessful-mind</b> · 2 workflows · updated 1d ago</summary>
+<summary>🟢 <b>accessful-mind</b> · 2 workflows · updated 2d ago</summary>
 
 | Workflow | Status | Last run |
 | --- | --- | --- |
 | [Validate candidate](https://github.com/Accessful-AI/accessful-mind/actions/runs/50725532397) | ✅ success | 2026-12-21 04:08 UTC |
 | [Build & Deploy to k3s](https://github.com/Accessful-AI/accessful-mind/actions/runs/48923022146) | ✅ success | 2026-12-12 03:05 UTC |
-
-</details>
-
-<details>
-<summary>🔴 <b>accessful-uaudit</b> · 7 workflows · updated 1d ago</summary>
-
-| Workflow | Status | Last run |
-| --- | --- | --- |
-| [Claude Issue Fixer](https://github.com/Accessful-AI/accessful-uaudit/actions/runs/31735612908) | ❌ failure | 2026-12-13 12:58 UTC |
-| [Software Bill of Materials](https://github.com/Accessful-AI/accessful-uaudit/actions/runs/34831463630) | ✅ success | 2026-12-21 00:10 UTC |
-| [Refresh update metadata](https://github.com/Accessful-AI/accessful-uaudit/actions/runs/34825330748) | ✅ success | 2026-12-20 23:52 UTC |
-| [CI](https://github.com/Accessful-AI/accessful-uaudit/actions/runs/34057901544) | ✅ success | 2026-12-19 18:42 UTC |
-| [Claude Code Review](https://github.com/Accessful-AI/accessful-uaudit/actions/runs/34057901606) | ⏭️ skipped | 2026-12-19 18:41 UTC |
-| [Claude PR Reviewer](https://github.com/Accessful-AI/accessful-uaudit/actions/runs/34057901522) | ⏭️ skipped | 2026-12-19 18:41 UTC |
-| [Claude Code](https://github.com/Accessful-AI/accessful-uaudit/actions/runs/34057896369) | ⏭️ skipped | 2026-12-19 18:41 UTC |
 
 </details>
 
@@ -211,7 +211,7 @@
 </details>
 
 <details>
-<summary>🟢 <b>accessful-scan</b> · 1 workflow · updated 8d ago</summary>
+<summary>🟢 <b>accessful-scan</b> · 1 workflow · updated 9d ago</summary>
 
 | Workflow | Status | Last run |
 | --- | --- | --- |
@@ -220,7 +220,7 @@
 </details>
 
 <details>
-<summary>🟢 <b>accessful-discovery-service</b> · 1 workflow · updated 9d ago</summary>
+<summary>🟢 <b>accessful-discovery-service</b> · 1 workflow · updated 10d ago</summary>
 
 | Workflow | Status | Last run |
 | --- | --- | --- |
@@ -229,7 +229,7 @@
 </details>
 
 <details>
-<summary>🟢 <b>accessful-api-documentation</b> · 1 workflow · updated 10d ago</summary>
+<summary>🟢 <b>accessful-api-documentation</b> · 1 workflow · updated 11d ago</summary>
 
 | Workflow | Status | Last run |
 | --- | --- | --- |
@@ -279,4 +279,4 @@
 > Per repo the most severe workflow result determines the status. Dependabot and disabled workflows are omitted.
 
 
-*Last updated: 2026-12-22 18:42:30 UTC — auto-generated by the [Update Dashboard](https://github.com/Accessful-AI/.github/actions/workflows/dashboard.yml) workflow.*
+*Last updated: 2026-12-23 04:40:51 UTC — auto-generated by the [Update Dashboard](https://github.com/Accessful-AI/.github/actions/workflows/dashboard.yml) workflow.*
